@@ -1,5 +1,9 @@
 ### Install and build
 
+Installing Energi
+
+Developers' Guide
+
 ### Interface Documentation
 
 [Command Line Options](https://github.com/energicryptocurrency/energi3/wiki/Command-Line-Options)
