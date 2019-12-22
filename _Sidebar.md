@@ -1,6 +1,6 @@
 ### Install and build
 
-Installing Energi
+[Installation Guide](https://github.com/energicryptocurrency/energi3/wiki/Installation-Guide)
 
 Developers' Guide
 
@@ -9,6 +9,8 @@ Developers' Guide
 [Command Line Options](https://github.com/energicryptocurrency/energi3/wiki/Command-Line-Options)
 
 [JavaScript Console](https://github.com/energicryptocurrency/energi3/wiki/JavaScript-Console)
+
+[Appendix]()
 
 Management API
 
