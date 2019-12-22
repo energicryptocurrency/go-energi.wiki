@@ -6,6 +6,12 @@
 
 Developers' Guide
 
+### Usage
+
+[Staking]()
+
+[Running a Masternode]()
+
 ### Interface Documentation
 
 [Command Line Options](https://github.com/energicryptocurrency/energi3/wiki/Command-Line-Options)
