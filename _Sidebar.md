@@ -1,4 +1,4 @@
-![Energi-logo-dark](https://user-images.githubusercontent.com/29533633/71324276-41e32900-24dd-11ea-980b-8f274d37037b.png)
+![Energi-logo-white](https://user-images.githubusercontent.com/29533633/71324288-6a6b2300-24dd-11ea-839b-f8d3a547b334.png)
 
 ### Install and build
 
