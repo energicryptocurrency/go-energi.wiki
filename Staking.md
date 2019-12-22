@@ -74,3 +74,5 @@ personal.unlockAccount('0x4180...your_address...275a', 'password', 0, true)
 
 #### Result:
 `true`
+
+_Congratulations, you are now staking your coins!_
