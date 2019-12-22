@@ -1,7 +1,7 @@
 ![Energi-logo-dark](https://user-images.githubusercontent.com/29533633/71324276-41e32900-24dd-11ea-980b-8f274d37037b.png)
 
 
-Homepage
+[Homepage](https://github.com/energicryptocurrency/energi3/wiki)
 ### Install and build
 
 [Installing Energi](https://github.com/energicryptocurrency/energi3/wiki/Installing-Energi)
