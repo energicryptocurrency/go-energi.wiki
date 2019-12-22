@@ -2,7 +2,7 @@
 1. [Download & Installation](#download--installation)
 2. [Staking Setup](#staking-setup)
 3. [Masternode Setup](#masternode-setup)
-4. [Appendix](#appendix)
+4. [Troubleshooting / FAQ](#troubleshooting--faq)
 
 The intent of this document is to provide a step-by-step guide to download and configure Energi3 on a Windows computer. The guide can be used to set up staking as well as a masternode on a Windows PC. Guide tested on Windows 10.
 
@@ -14,11 +14,21 @@ The intent of this document is to provide a step-by-step guide to download and c
 ***
 
 # Download & Installation
-Now we are ready to download the Energi 3.x application. You can manually download the application or use the automation script.  The script will automate the process to download the Energi3 node application.  It will also download two start scripts and a JavaScript file (content of JavaScript provided in the chapter below: _Add-on JavaScript to check your balances_).  
+Now we are ready to download the Energi 3.x application. You can manually download the application or use the automation script.  The script will automate the process to download the Energi3 node application.  It will also download two start scripts and a JavaScript file (content in our [Appendix]()).  
 You only need to follow one of the provided solutions.
 
 <details>
 <summary><b>Click here for the Windows Setup:</b></summary>
+<br>
+<b>Sub-Parts</b>
+
+<ul>
+<li><a href="#10---energi3-installation">1.0 - Energi3 Installation</a></li>
+<li><a href="#11---testing-energi3-app">1.1 - Testing Energi3 App</a></li>
+<li><a href="#20---keystore-account-creation">2.0 - Keystore Account Creation</a></li>
+<li><a href="#21---copying-your-keystore-account">2.1 - Copying your Keystore Account</a></li>
+<li><a href="#22---backup-of-your-keystore-account">2.2 - Backup of your Keystore Account</a></li>
+</ul>
 <h4>1.0 - Energi3 Installation</h4>
 The chapter describes what directories need to be created for the Energi3 Node application. This is to keep a standard deployment across all platforms supported among all the community members.
 The chapter describes how to download the Energi3 Node application using a batch script.
@@ -165,6 +175,12 @@ Following the installation and setup of Energi3, here are the steps to setup a s
 
 <details>
 <summary><b>Click here for the Windows Staking Setup:</b></summary>
+<br>
+<b>Sub-Parts</b>
+<ul>
+<li><a href="#creating-a-shortcut">Creating a shortcut</a></li>
+<li><a href="#start-staking">Start staking</a></li>
+</ul>
 
 #### Creating a shortcut
 The scripts will redirect the console logs to a file. <i>They will not clutter the console.</i>
@@ -225,7 +241,7 @@ Working on it
 ***
 ***
 
-# Appendix
+# Troubleshooting / FAQ
 
 ***
 ***
