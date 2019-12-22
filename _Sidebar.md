@@ -2,7 +2,7 @@
 
 ### Install and build
 
-[Installation Guide](https://github.com/energicryptocurrency/energi3/wiki/Installation-Guide)
+[Installing Energi](https://github.com/energicryptocurrency/energi3/wiki/Installing-Energi)
 
 Developers' Guide
 
@@ -10,7 +10,7 @@ Developers' Guide
 
 [Staking]()
 
-[Running a Masternode]()
+[Masternode]()
 
 ### Interface Documentation
 
@@ -18,8 +18,10 @@ Developers' Guide
 
 [JavaScript Console](https://github.com/energicryptocurrency/energi3/wiki/JavaScript-Console)
 
-[Appendix]()
-
 Management API
 
 JSON-RPC server
+
+### Others
+
+Appendix
