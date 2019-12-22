@@ -200,21 +200,25 @@ run_mn_windows.bat     Start a masternode on Windows PC
 <li>Select the <code>run_windows.bat</code> script, right click over it and select <b>Create shortcut</b></li>
 <img src="https://user-images.githubusercontent.com/29533633/71322737-23743200-24cb-11ea-939e-ce045886bc72.png"></img>
 
-<li>Rename the shortcut you just created in <code>energi3</code></li>
+3. Rename the shortcut you just created in <code>energi3</code>
+
 <img src="https://user-images.githubusercontent.com/29533633/71322758-61715600-24cb-11ea-8986-ed6c470b8301.png"></img>
+
 <img src="https://user-images.githubusercontent.com/29533633/71322769-82d24200-24cb-11ea-8fbd-9df06be5bb2c.png"></img>
 
-<li>Drag the shortcut to your desktop</li>
+4. Drag the shortcut to your desktop
+
 <img src="https://user-images.githubusercontent.com/29533633/71322868-e610a400-24cc-11ea-957e-5391a79f21e3.PNG"></img>
 
-<li>Right click on the shortcut and click on <b>Edit</b>. We are going to add the personal account number created in the chapter above:</li>
+5. Right click on the shortcut and click on <b>Edit</b>. We are going to add the personal account number created in the chapter above:
+
 <img src="https://user-images.githubusercontent.com/29533633/71322965-19076780-24ce-11ea-9631-c6cc6e76f11d.PNG"></img>
+
 <img src="https://user-images.githubusercontent.com/29533633/71322970-32a8af00-24ce-11ea-9b69-64962b3a7220.png"></img>
 
-<li><code>set "PERSONAL_ACCOUNT=0x4180...your_address...275a"</code></li>
-</ul>
+<code>set "PERSONAL_ACCOUNT=0x4180...your_address...275a"</code>
 
-3. Run the Energi3 shortcut to start the Node. You will see the application console windows opening:
+6. Run the Energi3 shortcut to start the Node. You will see the application console windows opening:
 
 ![image9](https://user-images.githubusercontent.com/29533633/71320828-4bef3280-24b1-11ea-99c6-0471397272ce.png)
 
