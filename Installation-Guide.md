@@ -1,5 +1,8 @@
 # Table of Contents
 1. [Download & Installation](#download--installation)
+2. [Staking Setup](#staking-setup)
+3. [Masternode Setup](#masternode-setup)
+4. [Appendix](#appendix)
 
 The intent of this document is to provide a step-by-step guide to download and configure Energi3 on a Windows computer. The guide can be used to set up staking as well as a masternode on a Windows PC. Guide tested on Windows 10.
 
@@ -162,6 +165,8 @@ Following the installation and setup of Energi3, here are the steps to setup a s
 
 <details>
 <summary><b>Click here for the Windows Staking Setup:</b></summary>
+
+#### Creating a shortcut
 The scripts will redirect the console logs to a file. <i>They will not clutter the console.</i>
 
 ```
@@ -188,8 +193,24 @@ run_mn_windows.bat     Start a masternode on Windows PC
 
 <li>Right click on the shortcut and click on <b>Edit</b>. We are going to add the personal account number created in the chapter above:</li>
 <img src="https://user-images.githubusercontent.com/29533633/71322965-19076780-24ce-11ea-9631-c6cc6e76f11d.PNG"></img>
+<img src="https://user-images.githubusercontent.com/29533633/71322970-32a8af00-24ce-11ea-9b69-64962b3a7220.png"></img>
+
+<li><code>set "PERSONAL_ACCOUNT=0x4180...your_address...275a"</code></li>
 </ul>
+
+3. Run the Energi3 shortcut to start the Node. You will see the application console windows opening:
+
+![image9](https://user-images.githubusercontent.com/29533633/71320828-4bef3280-24b1-11ea-99c6-0471397272ce.png)
+
+You will need to keep the console open all the time.  If you close it, the application will stop.  You can minimize the Terminal window to keep the node running.
+
+On the Energi3 Node console, type `exit` to stop the node application.
+
+## Part 2 - Start Staking
+
 </details>
+
+
 
 <details>
 <summary><b>Click here for the Mac Setup:</b></summary>
