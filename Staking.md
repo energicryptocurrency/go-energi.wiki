@@ -56,5 +56,21 @@ You will need to keep the console open all the time.  If you close it, the appli
 
 On the Energi3 Node console, type `exit` to stop the node application.
 
-## Part 2 - Start Staking
 </details>
+
+<details>
+<summary><b>Click here for the Mac tutorial</b></summary>
+Working on it
+</details>
+
+# Start Staking
+In order to start staking you need a minimum of 1 NRG to stake.
+
+Run the following command to unlock the keystore account for staking:
+
+```
+personal.unlockAccount('0x4180...your_address...275a', 'password', 0, true)
+```
+
+#### Result:
+`true`
