@@ -66,13 +66,19 @@ Working on it
 # Start Staking
 In order to start staking you need a minimum of 1 NRG to stake.
 
-Run the following command to unlock the keystore account for staking:
-
+Run the following command to unlock your account and start staking:
+#### Command
 ```
 personal.unlockAccount('0x4180...your_address...275a', 'password', 0, true)
 ```
+#### Example Parameters
+```
+0x4180...your_address...275a       Your account address
+'password'                         Your Keystore account password
+0                                  ____
+true                               True means unlocked for staking only
+```
+#### Returns
+`true` - _If the account was successfully unlocked_
 
-#### Result:
-`true`
-
-_Congratulations, you are now staking your coins!_
+**Congratulations, you are now staking your coins!**
