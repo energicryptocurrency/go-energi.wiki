@@ -4,7 +4,7 @@
 
 # Table of Contents
 0. [Creating a shortcut](#creating-a-shortcut)
-1. [Start Staking](#start-staking)
+1. [Run your Masternode](#run-your-masternode)
 
 # Creating a shortcut
 Creating a shortcut is needed, for both staking and running a masternode.
@@ -63,16 +63,112 @@ On the Energi3 Node console, type `exit` to stop the node application.
 Working on it
 </details>
 
-# Start your Masternode
-In order to start staking you need a minimum of 1 NRG to stake.
+# Run your Masternode
+You need to have more than 10000 NRG to run a Masternode. This is true for Testnet as well as in Mainnet. If you do not have over 10000 NRG, go to the [Staking](https://github.com/energicryptocurrency/energi3/wiki/Staking) guide.
 
-Run the following command to unlock the keystore account for staking:
+1. Let's start by transferring the 10,000 NRG to the Masternode as collateral. Collaterals are represented my MNGR tokens.
+1 MNGR is equal to 10,000 NRG, and can be exchanged anytime in both ways. You can have up to 100,000 NRG (or 10 Masternodes) running on the same node.
 
+#### Command
 ```
-personal.unlockAccount('0x4180...your_address...275a', 'password', 0, true)
+masternode.depositCollateral('0x4180...your_address...275a', web3.toWei('10000', 'ether'), 'password')
+```
+#### Example Parameters
+```
+0x4180...your_address...275a       Your account address
+'password'                         Your Keystore account password
+'10000'                            # of NRG for the collateral (Don't change the value)
+'ether'                            _____ (Don't change the value)
+```
+#### Returns
+`0xa82712fbcec6e3....your_tx_id....a0122c45b37fd2b5d3ee` - _If the deposit for the collateral was successful_
+
+2. Check your wallet on our Explorer, and you will see a successful **Token Transfer** Transaction. You can also click on `Tokens` at the top-right corner to see your new MNGR token(s):
+
+![image29](https://user-images.githubusercontent.com/29533633/71354011-f5e6c180-257a-11ea-85eb-b71f8aeaae62.png)
+
+3. In the Coin Balance History tab, you will see the details of the transaction. It includes the amount transferred and the gas fee paid for the transaction:
+
+![image19](https://user-images.githubusercontent.com/29533633/71355537-af479600-257f-11ea-9954-2354a598d114.png)
+
+4. Before announcing your Masternode to the network, keep in mind that each time you will announce it, there is a gas fee you will have to pay. Check if the Masternode is already running:
+
+#### Command
+```
+masternode.masternodeInfo('0x4180...your_address...275a')
+```
+#### Example Parameters
+```
+0x4180...your_address...275a       Your account address
+```
+#### Returns
+```
+{
+  announcedBlock: 0,
+  collateral: 0,
+  enode: "",
+  isActive: false,
+  masternode: "0x0000000000000000000000000000000000000000",
+  owner: "0x0000000000000000000000000000000000000000"
+}
 ```
 
-#### Result:
-`true`
+5. You need to check your Energi enode ID. If you see the IP `127.0.0.1` at the end of the result, you will need to replace it with your 'Internet facing' IP address
 
-_Congratulations, you are now staking your coins!_
+#### Command
+```
+admin.nodeInfo.enode
+```
+#### Returns
+```
+"enode://999fb5..enode_ID..6b2d8d@35.24..your_machine_ip..17:49797"
+```
+
+6. It's time to announce your Masternode to the network. There is a gas price associated with the announcement.
+
+#### Command
+```
+masternode.announce('0x4180...your_address...275a', 'enode://999fb5..enode_ID..6b2d8d@35.245.169.17:49797', 'password')
+```
+#### Example Parameters
+```
+0x4180...your_address...275a       Your account address
+enode://99fb59...169.17:49797'     Your Energi enode ID (with your IP)
+'password'                         Your Keystore account password
+```
+#### Returns
+```
+`0xa82712fbcec6e3....your_tx_id....a0122c45b37fd2b5d3ee` - _If the masternode announcement was successful_
+```
+
+7. Check your wallet on our Explorer, and you will see a successful **Transaction** like below:
+
+![image31](https://user-images.githubusercontent.com/29533633/71355461-642d8300-257f-11ea-8356-b69b0b1336e2.png)
+
+You can see the gas fee paid in the `Coin Balance History` tab:
+
+![image28](https://user-images.githubusercontent.com/29533633/71354067-2169ac00-257b-11ea-908a-2a6bf67cbf3f.png)
+
+8. Now, check if your Masternode is currently active on the network:
+
+#### Command
+```
+masternode.masternodeInfo('0x4180...your_address...275a')
+```
+#### Example Parameters
+```
+0x4180...your_address...275a       Your account address
+```
+#### Returns
+```
+{
+    announcedBlock: 10565,
+    collateral: 5e+22,
+    enode: "enode://999fb5..enode_id..6b2d8d@35.245.169.17:49797",
+    isActive: true,
+    masternode: "0x9deb..mn_address..6dd2",
+    owner: "0x6731..address..5fa9"
+}
+```
+
+**Congratulations, you are now running a Masternode on Energi's network!**
