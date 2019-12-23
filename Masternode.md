@@ -24,11 +24,13 @@ run_mn_windows.bat     Start a masternode on Windows PC
 
 ![image4](https://user-images.githubusercontent.com/29533633/71322633-11de5a80-24ca-11ea-979b-4e9a9d5f9e4a.png)
 
+
 2. Create a shortcut to the <code>run_mn_windows.bat</code> script (Masternode script) to be able to run the Energi3 Node application from your desktop.
 <ul>
 <li>Open Explorer and go to <code>C:\energi3\bin</code></li>
 <li>Select the <code>run_windows.bat</code> script, right click over it and select <b>Create shortcut</b></li>
 <img src="https://user-images.githubusercontent.com/29533633/71322737-23743200-24cb-11ea-939e-ce045886bc72.png"></img>
+
 
 3. Rename the shortcut you just created in <code>energi3</code>
 
@@ -36,9 +38,11 @@ run_mn_windows.bat     Start a masternode on Windows PC
 
 <img src="https://user-images.githubusercontent.com/29533633/71322769-82d24200-24cb-11ea-8fbd-9df06be5bb2c.png"></img>
 
+
 4. Drag the shortcut to your desktop
 
 <img src="https://user-images.githubusercontent.com/29533633/71322868-e610a400-24cc-11ea-957e-5391a79f21e3.PNG"></img>
+
 
 5. Right click on the shortcut and click on <b>Edit</b>. We are going to add the personal account number created in the chapter above:
 
@@ -47,6 +51,7 @@ run_mn_windows.bat     Start a masternode on Windows PC
 <img src="https://user-images.githubusercontent.com/29533633/71322970-32a8af00-24ce-11ea-9b69-64962b3a7220.png"></img>
 
 <code>set "PERSONAL_ACCOUNT=0x4180...your_address...275a"</code>
+
 
 6. Run the Energi3 shortcut to start the Node. You will see the application console windows opening:
 
@@ -83,13 +88,16 @@ masternode.depositCollateral('0x4180...your_address...275a', web3.toWei('10000',
 #### Returns
 `0xa82712fbcec6e3....your_tx_id....a0122c45b37fd2b5d3ee` - _If the deposit for the collateral was successful_
 
+
 2. Check your wallet on our Explorer, and you will see a successful **Token Transfer** Transaction. You can also click on `Tokens` at the top-right corner to see your new MNGR token(s):
 
 ![image29](https://user-images.githubusercontent.com/29533633/71354011-f5e6c180-257a-11ea-85eb-b71f8aeaae62.png)
 
+
 3. In the Coin Balance History tab, you will see the details of the transaction. It includes the amount transferred and the gas fee paid for the transaction:
 
 ![image19](https://user-images.githubusercontent.com/29533633/71355537-af479600-257f-11ea-9954-2354a598d114.png)
+
 
 4. Before announcing your Masternode to the network, keep in mind that each time you will announce it, there is a gas fee you will have to pay. Check if the Masternode is already running:
 
@@ -113,6 +121,7 @@ masternode.masternodeInfo('0x4180...your_address...275a')
 }
 ```
 
+
 5. You need to check your Energi enode ID. If you see the IP `127.0.0.1` at the end of the result, you will need to replace it with your 'Internet facing' IP address
 
 #### Command
@@ -123,6 +132,7 @@ admin.nodeInfo.enode
 ```
 "enode://999fb5..enode_ID..6b2d8d@35.24..your_machine_ip..17:49797"
 ```
+
 
 6. It's time to announce your Masternode to the network. There is a gas price associated with the announcement.
 
@@ -141,6 +151,7 @@ enode://99fb59...169.17:49797'     Your Energi enode ID (with your IP)
 `0xa82712fbcec6e3....your_tx_id....a0122c45b37fd2b5d3ee` - _If the masternode announcement was successful_
 ```
 
+
 7. Check your wallet on our Explorer, and you will see a successful **Transaction** like below:
 
 ![image31](https://user-images.githubusercontent.com/29533633/71355461-642d8300-257f-11ea-8356-b69b0b1336e2.png)
@@ -148,6 +159,7 @@ enode://99fb59...169.17:49797'     Your Energi enode ID (with your IP)
 You can see the gas fee paid in the `Coin Balance History` tab:
 
 ![image28](https://user-images.githubusercontent.com/29533633/71354067-2169ac00-257b-11ea-908a-2a6bf67cbf3f.png)
+
 
 8. Now, check if your Masternode is currently active on the network:
 
@@ -170,5 +182,6 @@ masternode.masternodeInfo('0x4180...your_address...275a')
     owner: "0x6731..address..5fa9"
 }
 ```
+
 
 **Congratulations, you are now running a Masternode on Energi's network!**
