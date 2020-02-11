@@ -1,1 +1,1 @@
-Welcome to the energi3 wiki!
+Please proceed to https://energi.gitbook.io/
